@@ -1,0 +1,62 @@
+/* 前台布局样式 */
+.front-layout {
+  display: flex;
+  flex-direction: column;
+  min-height: 100vh;
+}
+
+.front-header {
+  background: #fff;
+  border-bottom: 1px solid #e5e7eb;
+  padding: 0 24px;
+  position: sticky;
+  top: 0;
+  z-index: 100;
+}
+
+.front-header-inner {
+  max-width: 1200px;
+  margin: 0 auto;
+  height: 60px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.front-header .logo {
+  font-size: 22px;
+  font-weight: 700;
+  color: #1f2937;
+}
+
+.front-nav {
+  display: flex;
+  gap: 24px;
+  align-items: center;
+}
+
+.front-nav a {
+  color: #4b5563;
+  font-size: 15px;
+  transition: color 0.2s;
+}
+
+.front-nav a:hover {
+  color: #111827;
+}
+
+.front-main {
+  flex: 1;
+  max-width: 1200px;
+  width: 100%;
+  margin: 0 auto;
+  padding: 24px;
+}
+
+.front-footer {
+  text-align: center;
+  padding: 20px;
+  color: #9ca3af;
+  font-size: 13px;
+  border-top: 1px solid #f3f4f6;
+}

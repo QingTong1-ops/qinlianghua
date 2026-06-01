@@ -1,0 +1,6 @@
+/* 商品详情页样式 —— 待实现 */
+.product-detail-page {
+  display: flex;
+  gap: 40px;
+  padding: 20px 0;
+}

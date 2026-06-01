@@ -1,0 +1,12 @@
+/* 商品管理页样式 —— 待实现 */
+.page-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 20px;
+}
+
+.page-header h2 {
+  font-size: 20px;
+  color: #1f2937;
+}
